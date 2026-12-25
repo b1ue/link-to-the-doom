@@ -1,0 +1,232 @@
+GameInfo
+{
+    PlayerClasses = "LinkPlayer"
+    StatusBarClass = "AlttpHud"
+
+    TitlePage = "TITLEPIC"
+    CreditPage = "TITLEPIC"
+    InfoPage = "HDMAP"
+    TitleMusic = "M_TITLE"
+    DrawReadThis = false
+    DimColor = "Black"
+    DimAmount = 0.80
+    BorderFlat = "HCFLOOR"
+    QuitMessages = "Leave Hyrule in darkness?", "Let Agahnim break the seal?", "Return to Link's bed?"
+
+    AddEventHandlers = "AlttpWorldHandler"
+}
+
+Cluster 1
+{
+    Hub
+}
+
+Map MAP01 "Light World - Hyrule"
+{
+    LevelNum = 1
+    Music = "M_OVERW"
+    Sky1 = "SKYHYR", 0.0
+    Cluster = 1
+    Next = "MAP02"
+    NoIntermission
+    NoJump
+    NoCrouch
+    F1 = "HDMAP"
+}
+
+Map MAP02 "Hyrule Castle & Dungeon"
+{
+    LevelNum = 2
+    Music = "M_CASTLE"
+    Sky1 = "SKYHYR", 0.0
+    Cluster = 1
+    Next = "MAP07"
+    NoIntermission
+    NoJump
+    NoCrouch
+    F1 = "HDMAP"
+}
+
+Map MAP03 "Eastern Palace"
+{
+    LevelNum = 3
+    Music = "M_DUNG"
+    Sky1 = "SKYHYR", 0.0
+    Cluster = 1
+    Next = "MAP04"
+    NoIntermission
+    NoJump
+    NoCrouch
+    F1 = "HDMAP"
+}
+
+Map MAP04 "Dark World - Pyramid of Power"
+{
+    LevelNum = 4
+    Music = "M_DARKW"
+    Sky1 = "SKYDRK", 0.0
+    Cluster = 1
+    Next = "MAP01"
+    NoIntermission
+    NoJump
+    NoCrouch
+    F1 = "DWMAP"
+}
+
+Map MAP05 "Link's House"
+{
+    LevelNum = 5
+    Music = "M_RAIN"
+    Cluster = 1
+    NoIntermission
+    NoJump
+    NoCrouch
+}
+
+Map MAP06 "Secret Passage"
+{
+    LevelNum = 6
+    Music = "M_CASTLE"
+    Cluster = 1
+    NoIntermission
+    NoJump
+    NoCrouch
+}
+
+Map MAP07 "Sewers & Sanctuary"
+{
+    LevelNum = 7
+    Music = "M_CASTLE"
+    Cluster = 1
+    Next = "MAP01"
+    NoIntermission
+    NoJump
+    NoCrouch
+    F1 = "HDMAP"
+}
+
+clearepisodes
+
+Episode MAP05
+{
+    Name = "A Link to the Past (Opening)"
+    Key = "L"
+}
+
+Episode MAP02
+{
+    Name = "Hyrule Castle & Dungeon"
+    Key = "C"
+}
+
+Episode MAP03
+{
+    Name = "Eastern Palace (Dungeon 1)"
+    Key = "E"
+}
+
+Episode MAP04
+{
+    Name = "Dark World (Pyramid of Power)"
+    Key = "D"
+}
+
+DoomEdNums
+{
+    // Enemies
+    15001 = GreenSoldier
+    15002 = BlueSoldier
+    15003 = RedSpearSoldier
+    15004 = AlttpOctorok
+    15005 = AlttpMoblin
+    15006 = AlttpTektite
+    15007 = AlttpKeese
+    15008 = AlttpRope
+    15009 = AlttpStalfos
+    15010 = BallChainTrooper
+    15011 = ArmosKnightBoss
+    15012 = AlttpRat
+    15013 = AlttpPopo
+    15014 = AlttpEyegore
+    15015 = AlttpRedEyegore
+    15016 = AlttpAntifairy
+    15017 = RoadGuard
+
+    // Interactive Props, Chests, Doors
+    16001 = AlttpBush
+    16002 = AlttpPot
+    16003 = AlttpTorchLit
+    16004 = AlttpTorchUnlit
+    16010 = ChestSmallKey
+    16011 = ChestBombs
+    16012 = ChestBow
+    16013 = ChestBoomerang
+    16014 = ChestHeartContainer
+    16015 = ChestMasterSword
+    16016 = ChestPendant
+    16017 = ChestRupeeCache
+    16018 = ChestLamp
+    16019 = ChestRomItem
+    16020 = AlttpLockedDoor
+    16021 = AlttpCrackedWall
+    16022 = CastleCellDoor
+    16030 = AlttpTree
+    16031 = AlttpDarkTree
+    16032 = AlttpStatue
+    16033 = AlttpSign
+    16040 = AlttpStairWarp
+    16041 = AlttpStairDest
+
+    // NPCs
+    17001 = NpcLinksUncle
+    17002 = NpcPrincessZelda
+
+    // Area Warp Portals
+    18001 = PortalToCastle
+    18002 = PortalToEasternPalace
+    18003 = PortalToDarkWorld
+    18004 = PortalToLightWorld
+    18005 = PortalToPassage
+    18006 = PortalToCourtyard
+    18007 = ThroneMantle
+    18008 = SanctuaryExit
+
+    // Pickups
+    19001 = AlttpHeart
+    19002 = AlttpHeartContainer
+    19003 = AlttpRupeeGreen
+    19004 = AlttpRupeeBlue
+    19005 = AlttpRupeeRed
+    19006 = AlttpMagicJar
+    19007 = AlttpSmallKey
+    19008 = AlttpBombBundle
+    19009 = AlttpArrowBundle
+    19010 = FighterSword
+    19011 = AlttpLantern
+}
+
+skill easy
+{
+    AutoUseHealth
+    DamageFactor = 0.5
+    SpawnFilter = Easy
+    Name = "Story Mode (Half Damage)"
+    Key = "e"
+}
+
+skill normal
+{
+    SpawnFilter = Normal
+    Name = "Hero of Hyrule"
+    Key = "h"
+    DefaultSkill
+}
+
+skill hard
+{
+    FastMonsters
+    DamageFactor = 1.5
+    SpawnFilter = Hard
+    Name = "Master Quest"
+    Key = "m"
+}

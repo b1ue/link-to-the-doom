@@ -1,0 +1,32 @@
+# Source-only repository. Opt in each new path after reviewing it.
+# Keep ROMs, archives, build/, dist/, backups, engines and local environments private.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build.py
+!/play.sh
+
+!/tools/
+!/tools/build_maps.py
+!/tools/dungeon_decoder.py
+!/tools/extract_assets.py
+!/tools/extract_audio.py
+!/tools/rom_art.py
+!/tools/rom_reader.py
+!/tools/spc_render.c
+
+!/pk3_src/
+!/pk3_src/ANIMDEFS
+!/pk3_src/GAMEINFO
+!/pk3_src/GLDEFS
+!/pk3_src/SNDINFO
+!/pk3_src/ZMAPINFO
+!/pk3_src/ZSCRIPT
+!/pk3_src/actors/
+!/pk3_src/actors/AlttpHud.zs
+!/pk3_src/actors/ItemsAndPickups.zs
+!/pk3_src/actors/LinkPlayer.zs
+!/pk3_src/actors/Monsters.zs
+!/pk3_src/actors/PropsAndWorld.zs
+!/pk3_src/actors/Weapons.zs

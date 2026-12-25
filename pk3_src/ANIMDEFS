@@ -1,0 +1,9 @@
+texture LWWATR1
+    pic LWWATR1 tics 12
+    pic LWWATR2 tics 12
+    pic LWWATR3 tics 12
+
+texture DWWATR1
+    pic DWWATR1 tics 12
+    pic DWWATR2 tics 12
+    pic DWWATR3 tics 12

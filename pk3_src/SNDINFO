@@ -1,0 +1,38 @@
+alttp/sword_slash   sounds/SWDSLSH.ogg
+alttp/sword_slash2  sounds/SWDSLS2.ogg
+alttp/sword_slash3  sounds/SWDSLS3.ogg
+alttp/sword_charge  sounds/SWDCHRG.ogg
+alttp/sword_spin    sounds/SWDSPIN.ogg
+alttp/sword_beam    sounds/SWDBEAM.ogg
+alttp/arrow         sounds/ARWSHOT.ogg
+alttp/arrow_hit     sounds/ARWHIT.ogg
+alttp/boomerang     sounds/BOOMRNG.ogg
+alttp/bomb_drop     sounds/BOMBDRP.ogg
+alttp/bomb_explode  sounds/BOMBEXP.ogg
+alttp/lantern       sounds/LANTERN.ogg
+alttp/rupee         sounds/RUPEE.ogg
+alttp/heart         sounds/HEART.ogg
+alttp/key           sounds/KEYGET.ogg
+alttp/item_get      sounds/ITEMGET.ogg
+alttp/chest_open    sounds/CHESTOPN.ogg
+alttp/secret        sounds/SECRET.ogg
+alttp/door_open     sounds/DOOROPN.ogg
+alttp/stairs        sounds/STAIRS.ogg
+alttp/mantle        sounds/MANTLE.ogg
+alttp/text          sounds/TEXT.ogg
+alttp/fall          sounds/FALL.ogg
+alttp/bush_cut      sounds/BUSHCT.ogg
+alttp/enemy_hit     sounds/ENMHIT.ogg
+alttp/enemy_die     sounds/ENMDIE.ogg
+alttp/boss_hit      sounds/BOSSHIT.ogg
+alttp/link_hurt     sounds/LNKHURT.ogg
+alttp/link_die      sounds/LNKDIE.ogg
+alttp/low_life      sounds/LOWLIFE.ogg
+alttp/stun          sounds/STUN.ogg
+
+$playersound LinkPlayer male *pain100 alttp/link_hurt
+$playersound LinkPlayer male *pain75  alttp/link_hurt
+$playersound LinkPlayer male *pain50  alttp/link_hurt
+$playersound LinkPlayer male *pain25  alttp/link_hurt
+$playersound LinkPlayer male *death   alttp/link_die
+$playersound LinkPlayer male *xdeath  alttp/link_die

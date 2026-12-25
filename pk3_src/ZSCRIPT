@@ -1,0 +1,8 @@
+version "4.7.1"
+
+#include "actors/ItemsAndPickups.zs"
+#include "actors/LinkPlayer.zs"
+#include "actors/Weapons.zs"
+#include "actors/Monsters.zs"
+#include "actors/PropsAndWorld.zs"
+#include "actors/AlttpHud.zs"

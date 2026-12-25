@@ -1,0 +1,89 @@
+// Dynamic Lights for ALttP Lantern, Dungeon Torches, Sword Beams, Fire, Bombs, & Warp Portals!
+
+flickerlight2 LANTERN_GLOW
+{
+    color 1.0 0.72 0.30
+    size 180
+    secondarysize 215
+    interval 0.08
+    offset 0 36 0
+}
+
+flickerlight2 TORCH_GLOW
+{
+    color 1.0 0.62 0.22
+    size 128
+    secondarysize 152
+    interval 0.12
+    offset 0 42 0
+}
+
+pointlight SWORD_BEAM_LIGHT
+{
+    color 0.45 0.85 1.0
+    size 72
+}
+
+pointlight BOMB_BLAST_LIGHT
+{
+    color 1.0 0.55 0.15
+    size 160
+}
+
+pointlight PORTAL_LIGHT
+{
+    color 0.35 0.78 1.0
+    size 112
+}
+
+pointlight DARK_PORTAL_LIGHT
+{
+    color 0.85 0.25 1.0
+    size 120
+}
+
+object AlttpTorchLit
+{
+    frame TRCHB { light TORCH_GLOW }
+    frame TRCHC { light TORCH_GLOW }
+}
+
+object AlttpFlameShot
+{
+    frame ZFLM { light TORCH_GLOW }
+}
+
+object AlttpSwordBeam
+{
+    frame SBMP { light SWORD_BEAM_LIGHT }
+}
+
+object AlttpThrownBomb
+{
+    frame ZEXP { light BOMB_BLAST_LIGHT }
+}
+
+object PortalToCastle
+{
+    frame PRTL { light PORTAL_LIGHT }
+}
+
+object PortalToEasternPalace
+{
+    frame PRTL { light PORTAL_LIGHT }
+}
+
+object PortalToLightWorld
+{
+    frame PRTL { light PORTAL_LIGHT }
+}
+
+object PortalToDarkWorld
+{
+    frame PRTL { light DARK_PORTAL_LIGHT }
+}
+
+object LinkLanternLight
+{
+    frame TNT1 { light LANTERN_GLOW }
+}
